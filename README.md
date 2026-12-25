@@ -1,23 +1,51 @@
-# Live Handling Manager — Live In-Game Editor (Handling.cfg)
+# Live Handling Manager (GTA: San Andreas)
 
-A standalone MoonLoader script by **Chasity** that lets you edit, paste, save, and switch vehicle `handling.cfg` lines live in-game in **GTA: San Andreas** (`v1.0 US`) and **SA:MP** (`0.3.7-R5`) without restarting or modifying original game files.
+A live in-game `handling.cfg` editor for **GTA: San Andreas (1.0 US)** and **SA-MP** using MoonLoader.  
+Edit, test, and toggle vehicle handling presets in real time without restarting the game or overwriting your game files.
 
-🔒 **Official Download & Video Preview:** [Exclusively available on LibertyCity](https://libertycity.net/files/gta-san-andreas/250873-live-handling-manager-live-in-game.html)
+> **This repository contains the free v1.0 edition.**  
+> **v2.0 (Updated Edition) is available on Patreon:**  
+> **[Get Live Handling Manager v2.0 on Patreon →](https://www.patreon.com/ChasityMods/posts/live-handling-v2-179317863)**
 
-## ✨ Highlights
-* **Live In-Game Editing & Auto-Backup:** Paste standard 36-field `handling.cfg` lines (plus optional 16-field `!` bike lean lines), read stock values in one click, and automatically restore original handling anytime or on exit.
-* **Cars, Bikes, Mopeds & Quadbike:** Supports all cars/trucks (`ID 400–611`) and 11 motorized bikes/quads with categorized presets (`Drift`, `Race`, `Drag`, `Bike`, `Mod`, `Other`) saved to `config.json` or exported to `.txt`.
-* **Safe Suspension & Standalone UI:** Prevents custom handling lines from sinking vehicles into the ground, works with limit adjusters and ENBSeries, and runs without SAMPFUNCS or ImGui.
+---
 
-## 🎮 Default Controls (In Vehicle)
-* **`Ctrl` + `3`:** Open or close the Live Handling Manager menu
-* **`Ctrl` + `9`:** Restore all vehicles to stock handling
-* **`ESC`:** Unfocus text box or close the menu
+## v1.0 (Free — Included Here)
+- **Live In-Game Editing:** Paste standard 36-field `handling.cfg` lines, tweak values, and toggle presets ON/OFF instantly
+- **Read Stock & Auto Backup:** Load any vehicle's stock handling line with one click and restore it anytime
+- **No File Overwriting:** Safely test handling changes in memory without permanently modifying `handling.cfg`
 
-## 📦 Installation
-1. Download the official release from [LibertyCity](PLAK_HIER_JE_LIBERTYCITY_LINK).
-2. Ensure **MoonLoader** (`v0.26+` / `v0.27.0-preview3`) is installed on GTA: San Andreas `v1.0 US`.
-3. Drop `LiveHandlingManager.lua` into your `GTA San Andreas\moonloader` folder.
+### Installation (v1.0)
+1. Copy `LiveHandlingManager.lua` into your `GTA San Andreas\moonloader\` folder.
+2. Enter any vehicle in-game and press `Ctrl + 3`.
 
-## 👏 Credits
-* **Author:** Chasity (Do not reupload, modify, or sell without permission).
+### Default Controls (v1.0)
+- `Ctrl + 3` — Open / close menu
+- `Ctrl + 9` — Restore all vehicles to stock handling
+- `ESC` — Unfocus text box or close menu
+
+---
+
+## What's New in v2.0 (Patreon)
+- **Active field indicator** (`Field X/36` and `Field X/16`) while editing lines
+- **Collapsible Quick Tune (`-` / `+`)** for Speed, Accel, Grip, Brake, and Steer (live preview when editing an ON preset; does not touch suspension or mass)
+- **In-game hotkey rebinding** inside Settings (no Notepad editing needed)
+- **Search bar** and **`Current Veh` filter** on the Presets tab
+- **Delete confirmation** (`Del` → `Sure?`) to prevent accidental deletions
+- **`Import TXT` button** (reads `import_handling.txt` or `exported_handling.txt`)
+- **Saved window position** automatically persisted after dragging the header
+- **`Reload Config`** now preserves currently active live presets
+
+**[Download Live Handling Manager v2.0 →](https://www.patreon.com/ChasityMods/posts/live-handling-v2-179317863)**
+
+---
+
+## Requirements
+- GTA: San Andreas `1.0 US`
+- MoonLoader
+
+## Links
+- Patreon: https://www.patreon.com/ChasityMods
+- More Mods: https://github.com/ChasityMods
+
+---
+*Made By Chasity est 2027*
